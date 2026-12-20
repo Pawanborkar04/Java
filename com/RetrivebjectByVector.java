@@ -91,6 +91,18 @@ public class RetrivebjectByVector
 		
 		System.out.println("====================================");
 		
+		System.out.println("8. By using forEach loop");
+		
+		for(String str : s1)
+		{
+			System.out.println(str);
+		}
+		
+		
+		
+		
+		System.out.println("====================================");
+		
 		System.out.println("9 .Method Reference ");
 		
 		s1.forEach(IO::println);
